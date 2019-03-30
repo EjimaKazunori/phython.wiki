@@ -16,9 +16,12 @@
 [[>>>|macOS]]
 
 ## ３. プログラム
-公式の[Pythonチュートリアル](https://docs.python.org/ja/3/index.html)の内容を実施。<br>
+公式の[Pythonチュートリアル](https://docs.python.org/ja/3/index.html)の内容やGUIを実施。<br>
+
+---
 
 if文
+
 ```Python
 x = int(input("Please enter an integer:"))
 if x < 0:
@@ -33,6 +36,7 @@ else:
 ```
 
 実行結果
+
 ```
 $ python test.py
 Please enter an integer:1
@@ -44,4 +48,31 @@ $ python test.py
 Please enter an integer:0
 Zero
 ```
+---
 
+GUI
+
+```Python
+def __init__(self, parent=None):
+    super(MainWindow, self).__init__(parent)
+ 
+    # first checkbox
+    self.upper = QCheckBox('大文字', self)
+    self.upper.move(100, 30)
+ 
+    # secand checkbox
+    self.lower = QCheckBox('小文字', self)
+    self.lower.move(180, 30)
+ 
+    # grouping
+    self.group = QButtonGroup()
+    self.group.addButton(self.upper,1)
+    self.group.addButton(self.lower,2)
+ 
+    self.setGeometry(300, 50, 400, 350)
+    self.setWindowTitle('QCheckBox')
+```
+
+実行結果
+
+![チェックボックス](https://github.com/EjimaKazunori/phython/blob/master/checkbox.png)
