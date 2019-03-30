@@ -17,6 +17,7 @@
 
 ## ３. プログラム
 公式の[Pythonチュートリアル](https://docs.python.org/ja/3/index.html)の内容やGUIを実施。<br>
+以下実施した内容の一部
 
 ---
 
