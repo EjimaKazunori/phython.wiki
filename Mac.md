@@ -1,4 +1,4 @@
-[[>>>|Windows]]とほぼ同様。
+[[Windows|Windows]]とほぼ同様。
 
 [Visual Studio](https://visualstudio.microsoft.com/ja/vs/)
 
